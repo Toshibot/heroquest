@@ -1,0 +1,107 @@
+.tag-item {
+  padding: var(--space-half) var(--space-one-half);
+  border-radius: var(--space-quarter);
+  background: var(--color-indigo-50);
+  color: var(--color-white);
+
+  &.tag-close-out {
+    background: var(--color-petrol-70);
+  }
+
+  &.tag-in-progress {
+    background: var(--color-gold);
+  }
+
+  &.tag-urgent {
+    background: var(--color-urgent);
+  }
+
+  &.tag-warning {
+    background: var(--color-gold);
+  }
+
+  &.tag-success {
+    background: var(--color-success);
+  }
+
+  /*
+  Household Climate Action Planner
+  ======================================================*/
+
+  &.tag-item-with-icon:before {
+    font-family: 'Font Awesome 7 Free';
+    content: "";
+    margin-right: 8px;
+  }
+
+  &.tag-impact-low {
+    background-color: var(--color-plum-20);
+    color: var(--color-text);
+
+    &.tag-item-with-icon:before {
+      content: "";
+      font-weight: 600;
+    }
+  }
+
+  &.tag-impact-medium {
+    background-color: var(--color-plum-50);
+    color: white;
+
+    &.tag-item-with-icon:before {
+      content: "";
+      font-weight: 600;
+    }
+  }
+
+  &.tag-impact-high {
+    background-color: var(--color-plum-70);
+    color: white;
+
+    &.tag-item-with-icon:before {
+      content: "";
+      font-weight: 600;
+    }
+  }
+
+  &.tag-cost-low {
+    background-color: var(--color-petrol-20);
+    color: white;
+
+    &.tag-item-with-icon:before {
+      content: "";
+      font-weight: 600;
+    }
+  }
+
+  &.tag-cost-medium {
+    background-color: var(--color-petrol-50);
+    color: white;
+
+    &.tag-item-with-icon:before {
+      content: "";
+      font-weight: 600;
+    }
+  }
+
+  &.tag-cost-high {
+    background-color: var(--color-petrol-70);
+    color: white;
+
+    &.tag-item-with-icon:before {
+      content: "";
+      font-weight: 600;
+    }
+  }
+}
+
+/*
+Responsive
+======================================================*/
+
+@media screen and (max-width: 768px) {
+  .tag-item {
+    display: block;
+    margin-bottom: var(--space-quarter);
+  }
+}

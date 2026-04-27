@@ -1,0 +1,473 @@
+/*
+CUSTOM CSS - INFOGRAPHICS
+==================================================================================*/
+
+.infographic-container {
+  display: flex;
+  flex-direction: row;
+
+  @media screen and (max-width: 1024px) {
+    display: block;
+  }
+
+  &.primary {
+    .infographic-card {
+      flex-basis: 33%;
+    }
+  }
+}
+
+/* Flags */
+.infographic-flag {
+  display: flex;
+  flex-direction: row;
+  gap: var(--space);
+  justify-content: center;
+  padding-bottom: var(--space-triple);
+
+  img {
+    width: 108px;
+  }
+}
+
+/* Cards */
+.infographic-card {
+  padding: var(--space-double);
+  text-align: center;
+
+  h3 {
+    font-size: var(--heading-primary-font-size-lrg);
+    font-weight: 400;
+  }
+
+  h4 {
+    font-size: var(--heading-secondary-font-size-lrg);
+  }
+
+  &.double-width {
+    flex-grow: 2;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* Icons */
+.infographic-icon {
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+  fill: var(--b-indigo);
+  padding-bottom: var(--space);
+
+  svg {
+    overflow: visible;
+  }
+
+  &:is(h4) {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* Globals */
+
+:root {
+  --b-indigo-80: #344783;
+  --b-indigo-70: #5266A8;
+  --b-indigo-20: #C3CDED;
+  --b-gold-20: #FFE8B2;
+}
+
+.vert-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.p-medium {
+  padding: var(--space-double);
+}
+
+.theme-dark {
+  background: var(--b-indigo);
+  color: white;
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p {
+    color: white;
+  }
+
+  .infographic-icon {
+    fill: white;
+  }
+}
+
+.theme-light {
+  background: var(--b-gray-bright);
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p {
+    color: var(--b-indigo);
+  }
+}
+
+.theme-yellow {
+  background: var(--b-gold-20);
+}
+
+.theme-mid {
+  background: var(--b-blue);
+}
+
+
+
+.height-100 {
+  height: 100%;
+}
+
+
+/*================================================================================ 
+Population 
+==================================================================================*/
+
+.infographic-container.overseas {
+  gap: 0;
+  background: white;
+
+  .infographic-card {
+    flex-basis: 20%;
+
+    h5 {
+      margin-bottom: 0;
+      font-size: var(--base-font-size);
+    }
+  }
+
+  .infographic-flag {
+    padding-bottom: var(--space);
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.population-ages {
+  position: relative;
+  padding: var(--space-double);
+  background: var(--b-gray-bright);
+
+
+  h3 {
+    text-align: center;
+    margin-bottom: var(--space-double);
+  }
+
+  .percentage-container {
+    text-align: right;
+  }
+
+  .percentage-item {
+    margin-bottom: var(--space);
+    display: flex;
+    flex-basis: 50%;
+    gap: var(--space-half);
+
+    p {
+      line-height: 28px;
+      padding-left: var(--space-half);
+      margin-bottom: 0;
+    }
+
+    .percentage-bar {
+      display: inline-block;
+      background: var(--b-indigo);
+      height: 28px;
+      padding-right: var(--space-half);
+
+      p {
+        color: #fff;
+        margin-top: 0;
+      }
+    }
+
+    .percentage-title,
+    .percentage-bar-container {
+      flex-basis: 50%;
+    }
+
+    .percentage-bar-container {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+    }
+
+    .percentage-title {
+      text-align: left;
+
+      p {
+        margin-top: 0;
+      }
+
+      @media screen and (max-width: 1024px) {
+        span {
+          display: none;
+        }
+      }
+    }
+  }
+
+  .median-age {
+    position: absolute;
+    top: var(--space-double);
+    left: var(--space-double);
+    padding: var(--space-double);
+    text-align: center;
+    background: white;
+
+    h3 {
+      font-size: var(--heading-primary-font-size-lrg);
+      font-weight: 400;
+      margin: 0;
+    }
+
+    p {
+      margin: 0;
+    }
+  }
+
+  @media screen and (max-width: 1024px) {
+
+    .median-age {
+      position: relative;
+      top: 0;
+      left: 0;
+      margin-top: var(--space-triple);
+    }
+  }
+}
+
+
+/*================================================================================ 
+Employment
+==================================================================================*/
+
+.infographic-card.employment-industries {
+  h3 {
+    font-size: var(--base-font-size);
+    padding: var(--space-double) 0 0;
+
+    @media screen and (max-width: 1024px) {
+      margin-bottom: var(--space-double);
+    }
+  }
+
+  .industries {
+    display: flex;
+    flex-direction: row;
+
+    .industry {
+      flex-basis: 25%;
+      padding: 0 var(--space);
+    }
+  }
+
+  /*
+  Responsive
+  ======================================================*/
+
+  @media screen and (max-width: 1024px) {
+    padding: var(--space-double);
+
+    .industries {
+      display: block;
+
+      .industry {
+        padding: var(--space);
+      }
+    }
+  }
+}
+
+/*================================================================================
+Housing
+==================================================================================*/
+
+.households {
+  display: flex;
+  flex-direction: row;
+  flex-basis: 50%;
+
+  h4,
+  p {
+    color: white;
+  }
+
+  .households-owned {
+    padding: var(--space-double);
+    width: 45%;
+    background: var(--b-indigo-70);
+    color: white;
+
+    p {
+      margin-bottom: var(--space);
+    }
+  }
+
+  .households-mortgaged {
+    padding: var(--space-double);
+    width: 32%;
+    background: var(--b-indigo-80);
+    color: white;
+
+    p {
+      margin-bottom: var(--space);
+    }
+  }
+
+  .households-rented {
+    padding: var(--space-double);
+    width: 24%;
+    background: var(--b-indigo);
+    color: white;
+
+    p {
+      margin-bottom: var(--space);
+    }
+  }
+
+  @media screen and (max-width: 1024px) {
+    display: block;
+
+    .households-owned,
+    .households-mortgaged,
+    .households-rented {
+      width: auto;
+    }
+  }
+}
+
+.household-payments {
+  display: flex;
+  flex-direction: row;
+  flex-basis: 50%;
+
+
+  .mortage-payment,
+  .rent-payment {
+    flex-basis: 50%;
+
+    p {
+      margin-bottom: 0;
+    }
+  }
+
+  .mortage-payment {
+    background: var(--b-blue);
+  }
+
+  .rent-payment {
+    background: var(--b-gray-bright);
+  }
+
+  @media screen and (max-width: 1024px) {
+    display: block;
+
+    .mortage-payment,
+    .rent-payment {
+      padding: var(--space) 0;
+    }
+  }
+}
+
+
+
+/* ================================================================================ 
+Weather 
+==================================================================================*/
+
+.weather-facts {
+  display: flex;
+  flex-direction: column;
+
+  .top-months,
+  .rainfall {
+    flex-basis: 50%;
+    display: flex;
+    flex-direction: row;
+
+    .fact {
+      flex-basis: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      &.hottest {
+        background: #FFE8B2;
+      }
+
+      &.coldest {
+        background: var(--b-indigo-20);
+      }
+
+      &.rainy-days {
+        background: var(--b-indigo);
+
+        h3,
+        p {
+          color: white;
+        }
+
+        @media screen and (max-width: 1024px) {
+          background: var(--b-indigo-80);
+        }
+      }
+
+      &.rainfall {
+        background: var(--b-indigo-80);
+
+        h3,
+        p {
+          color: white;
+        }
+
+        @media screen and (max-width: 1024px) {
+          background: var(--b-indigo);
+        }
+      }
+
+      p {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .rainfall {
+    background: var(--b-blue);
+  }
+
+  @media screen and (max-width: 1024px) {
+    display: block;
+
+    .top-months,
+    .rainfall,
+    .fact {
+      display: block;
+    }
+
+    .fact {
+      padding: var(--space-double);
+    }
+  }
+}

@@ -1,0 +1,28 @@
+.c-card-container {
+  display: flex;
+  filter: var(--shadow-filter);
+
+  .c-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--color-secondary-light);
+    clip-path: var(--shape-cutaway-large);
+    padding: var(--space-double);
+    text-align: left;
+
+    .cta-button {
+      background: transparent;
+      color: var(--color-primary);
+      padding: 0;
+
+      &:after {
+        content: var(--shape-chevron-dark);
+      }
+    }
+
+    &:hover {
+      background: var(--color-secondary);
+      cursor: pointer;
+    }
+  }
+}
