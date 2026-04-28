@@ -32,6 +32,7 @@
     font-family: 'Font Awesome 7 Free';
     content: "";
     margin-right: 8px;
+    font-weight: 600;
   }
 
   &.tag-impact-low {
