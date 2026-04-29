@@ -146,9 +146,17 @@ ul {
 .theme-light {
   color: var(--color-primary);
   background-color: var(--color-secondary-light);
+
+  & p {
+    color: var(--color-primary);
+  }
 }
 
 .theme-white {
   color: var(--color-primary);
   background-color: var(--color-white);
+
+  & p {
+    color: var(--color-primary);
+  }
 }

@@ -37,6 +37,13 @@
     flex-direction: row-reverse;
   }
 
+  .flex-center-horizontal\@large,
+  .horiz-center\@large {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+
   /* Padding */
   .p-large\@large {
     padding: var(--space-quadruple);
