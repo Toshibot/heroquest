@@ -489,6 +489,13 @@ Large Screens
     flex-direction: row-reverse;
   }
 
+  .flex-center-horizontal\@large,
+  .horiz-center\@large {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+
   /*
   Padding
   ======================================================*/
@@ -714,6 +721,13 @@ Small Screens
 
   .flex-row-reverse\@small {
     flex-direction: row-reverse;
+  }
+
+  .flex-center-horizontal\@small,
+  .horiz-center\@small {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
   }
 
   /*
