@@ -131,3 +131,11 @@
     background: var(--color-white);
   }
 }
+
+.theme-dark,
+.theme-white,
+.theme-light {
+  .ds-label {
+    color: var(--color-indigo-50);
+  }
+}
