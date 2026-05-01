@@ -12,18 +12,27 @@
   }
 
   &.ds-color-block-indigo {
-    color: white;
     background: var(--color-indigo);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-indigo-80 {
-    color: white;
     background: var(--color-indigo-80);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-indigo-70 {
-    color: white;
     background: var(--color-indigo-70);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-indigo-50 {
@@ -35,13 +44,19 @@
   }
 
   &.ds-color-block-petrol-dark {
-    color: white;
     background: var(--color-petrol-dark);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-petrol-80 {
-    color: white;
     background: var(--color-petrol-80);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-petrol-70 {
@@ -57,18 +72,27 @@
   }
 
   &.ds-color-block-plum-dark {
-    color: white;
     background: var(--color-plum-dark);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-plum-70 {
-    color: white;
     background: var(--color-plum-70);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-plum-50 {
-    color: white;
     background: var(--color-plum-50);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-plum-20 {
@@ -76,8 +100,11 @@
   }
 
   &.ds-color-block-gold {
-    color: white;
     background: var(--color-gold);
+
+    & p {
+      color: white;
+    }
   }
 
   &.ds-color-block-gold-70 {
