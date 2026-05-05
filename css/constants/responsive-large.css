@@ -44,6 +44,26 @@
     justify-content: center;
   }
 
+  .flex-basis-25\@large {
+    flex-basis: 25%;
+  }
+
+  .flex-basis-33\@large {
+    flex-basis: 33%;
+  }
+
+  .flex-basis-50\@large {
+    flex-basis: 50%;
+  }
+
+  .flex-basis-66\@large {
+    flex-basis: 66%;
+  }
+
+  .flex-basis-75\@large {
+    flex-basis: 75%;
+  }
+
   /* Padding */
   .p-large\@large {
     padding: var(--space-quadruple);
