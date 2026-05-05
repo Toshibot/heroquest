@@ -49,6 +49,14 @@
   justify-content: center;
 }
 
+.flex-end {
+  justify-content: flex-end;
+}
+
+.flex-basis-33 {
+  flex-basis: 33%;
+}
+
 .flex-gap-zero {
   gap: 0;
 }
