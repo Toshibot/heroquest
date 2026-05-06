@@ -1,0 +1,45 @@
+/*
+Backgrounds / Component Themes
+======================================================*/
+.bg-dark,
+.bg-indigo {
+  background-color: var(--color-indigo);
+  color: white;
+}
+
+.bg-indigo-80 {
+  background-color: var(--color-indigo-80);
+  color: white;
+}
+
+.bg-indigo-70 {
+  background-color: var(--color-indigo-70);
+  color: white;
+}
+
+.bg-gold {
+  background-color: var(--color-gold);
+  color: var(--color-text);
+}
+
+.bg-gold-50 {
+  background-color: var(--color-gold-50);
+  color: var(--color-text);
+}
+
+.bg-plum,
+.bg-plum-80 {
+  background-color: var(--color-plum-80);
+  color: white;
+}
+
+.bg-plum-50 {
+  background-color: var(--color-plum-50);
+  color: white;
+}
+
+.bg-light,
+.bg-petrol-20 {
+  background-color: var(--color-petrol-20);
+  color: var(--color-text);
+}
