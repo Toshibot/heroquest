@@ -1,6 +1,6 @@
 @import "plugins/reset.css";
 @import "constants/variables.css";
-@import "constants/universal-classes.css";
+@import "custom-css/universal-classes.css";
 @import "components/ds.css";
 @import "components/accordion.css";
 @import "components/card.css";

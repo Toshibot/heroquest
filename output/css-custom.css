@@ -1,4 +1,4 @@
-/* css/constants/custom-variables.css */
+/* css/custom-css/custom-variables.css */
 :root {
   --color-indigo: var(--b-indigo);
   --color-indigo-80: #344783;
@@ -29,7 +29,7 @@
   --shadow-box: 0px 6px 10px #0000004a;
 }
 
-/* css/constants/bg-themes.css */
+/* css/custom-css/bg-themes.css */
 .bg-dark, .bg-indigo {
   background-color: var(--color-indigo);
   color: #fff;
@@ -70,7 +70,7 @@
   color: var(--color-text);
 }
 
-/* css/constants/universal-classes.css */
+/* css/custom-css/universal-classes.css */
 .text-left {
   text-align: left;
 }
@@ -391,7 +391,7 @@
   clip-path: var(--shape-cutaway-small);
 }
 
-/* css/constants/responsive-large.css */
+/* css/custom-css/responsive-large.css */
 @media (min-width: 769px) {
   .flex-row\@large {
     flex-direction: row;
@@ -636,7 +636,7 @@
   }
 }
 
-/* css/constants/responsive-small.css */
+/* css/custom-css/responsive-small.css */
 @media (max-width: 768px) {
   .flex-row\@small {
     flex-direction: row;
