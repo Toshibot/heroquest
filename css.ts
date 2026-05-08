@@ -1,4 +1,4 @@
 await Bun.build({
-  entrypoints: ['./css/css-custom.css'],
+  entrypoints: ['./css/custom-universal-css/css-custom.css'],
   outdir: './output'
 })

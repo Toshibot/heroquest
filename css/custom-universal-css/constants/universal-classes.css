@@ -1,8 +1,8 @@
 /* Element Construction CSS
 ==================================== */
 
-@import "responsive-small.css";
-@import "responsive-large.css";
+@import "responsive/responsive-small.css";
+@import "responsive/responsive-large.css";
 
 .text-left {
   text-align: left;
