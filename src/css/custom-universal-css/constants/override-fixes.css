@@ -1,0 +1,12 @@
+/*================================================================================
+Override Fixes
+==================================================================================*/
+
+/*
+Links
+======================================================*/
+
+/* Background Light */
+.paragraph.paragraph--bg-light .text-long a[href]:not(.resource-link a, .button) {
+  background-color: var(--color-petrol-20);
+}
