@@ -14,7 +14,7 @@ bun start
 This will start a localhost server and run it on localhost:3000
 
 ## Custom CSS generation
-The custom css is contained in src/css/custom-universal-css folder. You can run the bundler to bundle all of the custom css files into one file contained in the 'dist' folder.
+The custom css is contained in src/css/custom-universal-css folder. You can run the bundler to bundle all of the custom css files into one file named 'css-custom.css' contained in the 'dist' folder.
 
 To run:
 ```bash
