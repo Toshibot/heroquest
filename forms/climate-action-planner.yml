@@ -27,6 +27,9 @@ custom_css:
       --color-gray: silver;
     --color-white: white;
     }
+    .webform-card {
+    border: none;
+    }
     .tag-item {
       padding: var(--space-half) var(--space-one-half);
       border-radius: var(--space-quarter);
@@ -37,61 +40,49 @@ custom_css:
               content: "";
               margin-right: 8px;
             }
-
             &.tag-impact-low {
               background-color: var(--color-plum-20);
               color: var(--color-text);
-
               &.tag-item-with-icon:before {
                 content: "";
                 font-weight: 600;
               }
             }
-
             &.tag-impact-medium {
               background-color: var(--color-plum-50);
               color: white;
-
               &.tag-item-with-icon:before {
                 content: "";
                 font-weight: 600;
               }
             }
-
             &.tag-impact-high {
               background-color: var(--color-plum-70);
               color: white;
-
               &.tag-item-with-icon:before {
                 content: "";
                 font-weight: 600;
               }
             }
-
             &.tag-cost-low {
               background-color: var(--color-gold-20);
               color: var(--color-text);
-
               &.tag-item-with-icon:before {
                 content: "";
                 font-weight: 600;
               }
             }
-
             &.tag-cost-medium {
               background-color: var(--color-gold-50);
               color: var(--color-text);
-
               &.tag-item-with-icon:before {
                 content: "";
                 font-weight: 600;
               }
             }
-
             &.tag-cost-high {
               background-color: var(--color-gold);
               color: white;
-
               &.tag-item-with-icon:before {
                 content: "";
                 font-weight: 600;
@@ -101,12 +92,13 @@ custom_css:
     </style>
   '#format': full_html
 own_or_rent:
-  '#type': wizard_page
+  '#type': card
   '#title': 'Own or Rent'
-  '#next_button_label': 'Low-cost energy use changes >'
+  '#title_display': invisible
+  '#format': container
   intro:
     '#type': markup
-    '#markup': '<p><span>This planner helps you identify practical actions you can take at home to reduce energy use, improve comfort, and lower emissions over time.</span></p><p><span>Because renters and homeowners have different levels of control over their homes, we’ll first ask whether you rent or own your dwelling. You’ll then see questions that are relevant to your situation.</span></p><p><span>For each action, tell us whether you:</span></p><ul type="disc"><li>Have already done it,</li><li>Plan to do it in the future, or</li><li>not applicable to your home.</li></ul><p><span>Some actions may not be possible due to building type, cost or rental arrangements — that’s completely fine.</span></p><p><span>At the end, you’ll receive a simple summary of your responses that you can save or print for your own reference.</span></p><p>&nbsp;</p><h2 class="m-t-large">Own or Rent</h2>'
+    '#markup': '<p>This planner will help you identify practical actions to do at home that will:&nbsp;</p><ul><li>Reduce your energy use and energy bills</li><li>Help you to feel more thermally comfortable at home</li><li>Reduce your house''s impact on the environment</li></ul><p><span>First, we will ask you if you are a renter or an owner because based on this you can do different things with your home. You will then receive questions that are relevant to your situation.&nbsp;</span></p><p>For each action, record if:</p><ul><li>You plan to do the action in the future, or </li><li>This is not applicable to your home</li></ul><p>Some actions might not be possible due to your individual situation.&nbsp;</p><p>At the end, you’ll receive a simple summary of your responses that you can use to help plan changes for your home.&nbsp;</p><h2 class="m-t-large">Own or Rent</h2>'
   owner_or_renter:
     '#type': radios
     '#title': 'Do you rent or own the home you currently live in?'
@@ -117,14 +109,8 @@ own_or_rent:
     '#options_display': buttons
     '#required': true
 low_cost_energy:
-  '#type': wizard_page
+  '#type': card
   '#title': 'Low-cost energy use changes'
-  '#prev_button_label': '< Own or Rent'
-  '#next_button_label': 'Thermal comfort >'
-  heading_low_cost_energy:
-    '#type': processed_text
-    '#text': '<h2>Low-cost energy use changes</h2>'
-    '#format': full_html
   heading_manage_energy:
     '#type': processed_text
     '#text': '<h3>Manage energy use more efficiently at home</h3>'
@@ -132,35 +118,38 @@ low_cost_energy:
   appliances_use_full_loads:
     '#type': radios
     '#title': 'Use full loads for washing machine and dishwasher'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   appliances_use_when_generating_solar_power:
     '#type': radios
-    '#title': 'Use energy at cheaper times'
+    '#title': 'Use energy at off-peak times'
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   appliances_clean_filters_fix_fridge_seals:
     '#type': radios
     '#title': 'Use appliances efficiently: Clean filters/Fix fridge seals'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   heading_set_heating:
     '#type': processed_text
@@ -168,14 +157,15 @@ low_cost_energy:
     '#format': basic_html
   temperature_control_set:
     '#type': radios
-    '#title': 'Set heating to around 19–20°C in winter and 25–26°C in summer)'
+    '#title': 'Set heating to around 19–20°C in winter and 25–26°C in summer'
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   heading_lighting:
     '#type': processed_text
@@ -187,10 +177,11 @@ low_cost_energy:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   heading_your_home:
     '#type': processed_text
@@ -199,35 +190,38 @@ low_cost_energy:
   check_energy_bills:
     '#type': radios
     '#title': "Check household's energy bills to understand how much is used"
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   book_energy_assessment:
     '#type': radios
     '#title': 'Book a home energy assessment to find out how to improve'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   install_free_home_energy_monitor:
     '#type': radios
     '#title': 'Install a free home energy monitor'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -242,21 +236,23 @@ low_cost_energy:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   buy_renewable_energy_from_retailer:
     '#type': radios
     '#title': "Change household's energy bill to a plan that only uses renewable energy"
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   heading_appliances:
     '#type': processed_text
@@ -265,13 +261,14 @@ low_cost_energy:
   replace_dishwasher_energy_efficient:
     '#type': radios
     '#title': 'Where suitable, replace Dishwasher with energy efficient alternative'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -283,13 +280,14 @@ low_cost_energy:
   replace_washing_machine_energy_efficient:
     '#type': radios
     '#title': 'Where suitable, replace Washing Machine with energy efficient alternative'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   replace_dryer_energy_efficient:
     '#type': radios
@@ -297,10 +295,11 @@ low_cost_energy:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   replace_fridge_energy_efficient:
     '#type': radios
@@ -308,10 +307,11 @@ low_cost_energy:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   replace_ac_energy_efficient:
     '#type': radios
@@ -319,10 +319,11 @@ low_cost_energy:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-high">High Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -337,10 +338,11 @@ low_cost_energy:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -350,17 +352,19 @@ low_cost_energy:
         - ':input[name="owner_or_renter"]':
             value: Other
 thermal_comfort:
-  '#type': wizard_page
+  '#type': card
   '#title': 'Thermal comfort (draughts, curtains, insulation)'
-  '#prev_button_label': '< Low-cost energy use changes'
-  '#next_button_label': 'Heating, cooling and hot water >'
-  heading_thermal_comfort:
-    '#type': processed_text
-    '#text': '<h2>Thermal Comfort (draughts, curtains and insulation)</h2>'
-    '#format': basic_html
   heading_improve_draft_sealing:
     '#type': processed_text
     '#text': '<h3>Improve draught sealing</h3>'
+    '#format': basic_html
+  thermal_comfort_renter_intro:
+    '#type': processed_text
+    '#states':
+      visible:
+        ':input[name="owner_or_renter"]':
+          value: Renter
+    '#text': '<p><em>Renters can draught proof their homes if there is no open flued gas heating. They require the permission of the rental provider before starting. The rental provider must provide a good reason to decline the request.</em></p>'
     '#format': basic_html
   seal_gaps_doors:
     '#type': radios
@@ -368,10 +372,11 @@ thermal_comfort:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   seal_gaps_windows:
     '#type': radios
@@ -379,10 +384,11 @@ thermal_comfort:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   seal_gaps_vents:
     '#type': radios
@@ -390,25 +396,39 @@ thermal_comfort:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   heading_improve_window_performance:
     '#type': processed_text
     '#text': '<h3>Improve window performance</h3>'
     '#format': basic_html
+  install_outdoor_blinds_north_and_west_windows:
+    '#type': radios
+    '#title': 'Install outdoor blinds on your north and west facing windows'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
+    '#description_display': before
+    '#options':
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
+      'Plan to in the next 2 years': 'Plan to in the next 2 years'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
+    '#options_display': buttons
   install_pelmets_and_curtains:
     '#type': radios
-    '#title': 'Install curtains and pelmets to reduce heat loss and gain'
+    '#title': 'Install heavy curtains and pelmets to reduce heat loss and gain'
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   upgrade_to_eglass:
     '#type': radios
@@ -416,10 +436,11 @@ thermal_comfort:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -434,10 +455,11 @@ thermal_comfort:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-high">High Impact</span> <span class="tag-item tag-item-with-icon tag-cost-high">High Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -446,20 +468,45 @@ thermal_comfort:
         - or
         - ':input[name="owner_or_renter"]':
             value: Other
+  install_temporary_secondary_glazing_to_windows:
+    '#type': radios
+    '#title': 'Install temporary secondary glazing to your windows.'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
+    '#description_display': before
+    '#options':
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
+      'Plan to in the next 2 years': 'Plan to in the next 2 years'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
+    '#options_display': buttons
   heading_insulation:
     '#type': processed_text
     '#text': '<h3>Insulation</h3>'
     '#format': basic_html
+  lay_heavy_carpets_and_blankets:
+    '#type': radios
+    '#title': 'Lay heavy carpets and blankets over floorboards for extra insulation'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Low Cost</span></p>'
+    '#description_display': before
+    '#options':
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
+      'Plan to in the next 2 years': 'Plan to in the next 2 years'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
+    '#options_display': buttons
   insulation_ceiling:
     '#type': radios
     '#title': 'Install or improve ceiling insulation (where suitable)'
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-high">High Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -474,10 +521,11 @@ thermal_comfort:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-medium">Medium Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -492,10 +540,11 @@ thermal_comfort:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-high">High Impact</span> <span class="tag-item tag-item-with-icon tag-cost-high">High Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -505,14 +554,8 @@ thermal_comfort:
         - ':input[name="owner_or_renter"]':
             value: Other
 heating_cooling_and_hot_water:
-  '#type': wizard_page
+  '#type': card
   '#title': 'Heating, cooling and hot water'
-  '#prev_button_label': '< Thermal comfort'
-  '#next_button_label': 'Solar and batteries >'
-  heading_heating_cooling_and_hot_water:
-    '#type': processed_text
-    '#text': '<h2>Heating, cooling and hot water</h2>'
-    '#format': full_html
   heading_use_heating_cooling_efficiently:
     '#type': processed_text
     '#text': '<h3>Use heating and cooling more efficiently</h3>'
@@ -523,21 +566,23 @@ heating_cooling_and_hot_water:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   close_doors:
     '#type': radios
     '#title': 'Close doors for efficient heating or cooling'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   use_timers:
     '#type': radios
@@ -545,10 +590,11 @@ heating_cooling_and_hot_water:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   heading_replace_gas_heating:
     '#type': processed_text
@@ -567,10 +613,11 @@ heating_cooling_and_hot_water:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-high">High Impact</span> <span class="tag-item tag-item-with-icon tag-cost-high">High Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -586,13 +633,14 @@ heating_cooling_and_hot_water:
   install_low_flow_shower_head:
     '#type': radios
     '#title': 'Install a low-flow showerhead (where suitable and when replacing an existing system)'
-    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Low Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
+    '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-low">Small Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
   install_hot_water_system_with_heat_pump:
     '#type': radios
@@ -600,10 +648,11 @@ heating_cooling_and_hot_water:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-high">High Impact</span> <span class="tag-item tag-item-with-icon tag-cost-high">High Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -613,9 +662,8 @@ heating_cooling_and_hot_water:
         - ':input[name="owner_or_renter"]':
             value: Other
 solar_and_batteries:
-  '#type': wizard_page
+  '#type': card
   '#title': 'Solar and batteries'
-  '#prev_button_label': '< Heating, cooling and hot water'
   '#states':
     invisible:
       - ':input[name="owner_or_renter"]':
@@ -623,20 +671,17 @@ solar_and_batteries:
       - or
       - ':input[name="owner_or_renter"]':
           value: Other
-  heading_solar_and_batteries:
-    '#type': processed_text
-    '#text': '<h3>Solar and batteries</h3>'
-    '#format': full_html
   install_rooftop_solar_pv:
     '#type': radios
     '#title': 'Change the way I use my power to make use of solar during the day'
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-low">Low Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -654,10 +699,11 @@ solar_and_batteries:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-high">High Impact</span> <span class="tag-item tag-item-with-icon tag-cost-high">High Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
@@ -672,10 +718,11 @@ solar_and_batteries:
     '#description': '<p><span class="tag-item tag-item-with-icon tag-impact-medium">Medium Impact</span> <span class="tag-item tag-item-with-icon tag-cost-high">High Cost</span></p>'
     '#description_display': before
     '#options':
-      'Partially done / Plan to in the next 6 months': 'Partially done / Plan to in the next 6 months'
+      'Already complete': 'Already complete'
+      'Plan to in the next 6 months': 'Plan to in the next 6 months'
       'Plan to in the next 2 years': 'Plan to in the next 2 years'
-      'Plan to in the next 3-10 years': 'Plan to in the next 3-10 years'
-      'Not possible in my home / Not planning to': 'Not possible in my home / Not planning to'
+      'Plan to more than 2 years away': 'Plan to more than 2 years away'
+      'Not planning to do/Not applicable in my home': 'Not planning to do/Not applicable in my home'
     '#options_display': buttons
     '#states':
       invisible:
