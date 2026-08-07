@@ -922,10 +922,53 @@ Override Fixes
 ==================================================================================*/
 
 /*
+Content
+======================================================*/
+
+.paragraph h2 {
+  margin-bottom: var(--space-double);
+}
+
+.paragraph-basic-text hr {
+  margin: var(--space-double) 0;
+}
+
+/*
 Links
 ======================================================*/
 
 /* Background Light */
 .paragraph.paragraph--bg-light .text-long a[href]:not(.resource-link a, .button) {
   background-color: var(--color-petrol-20);
+}
+
+/*
+Tables
+======================================================*/
+
+.paragraph-basic-text table.dual-col-w-header {
+  thead {
+    background: var(--color-petrol-20);
+  }
+
+  th {
+    vertical-align: middle;
+    text-align: left;
+  }
+
+  tr {
+    border-top: 3px solid var(--color-petrol-20);
+  }
+
+  td {
+    vertical-align: top;
+
+    &:first-child {
+      font-weight: 600;
+    }
+
+    &:nth-child(n+2) {
+      border-left: 3px solid var(--color-petrol-20);
+    }
+  }
 }
