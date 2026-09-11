@@ -5,7 +5,7 @@
     display: flex;
     position: relative;
     clip-path: var(--shape-cutaway-small);
-    background-color: var(--color-secondary-light);
+    background-color: var(--color-petrol-20);
     padding: var(--space-one-half) var(--space-quadruple) var(--space-one-half) var(--space-one-half);
     text-transform: uppercase;
     font-size: 18px;
@@ -13,7 +13,7 @@
     transition: all 0.5s ease;
 
     &:after {
-      font-family: var(--font-icon);
+      font-family: "Font Awesome 7 Free";
       content: "";
       font-size: 1.5rem;
       font-weight: normal;
