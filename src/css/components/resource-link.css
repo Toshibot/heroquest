@@ -1,4 +1,4 @@
-.resource-link {
+.resource-link-manual {
   text-align: left;
 
   a {
@@ -8,8 +8,9 @@
     background-color: var(--color-petrol-20);
     padding: var(--space-one-half) var(--space-quadruple) var(--space-one-half) var(--space-one-half);
     text-transform: uppercase;
+    text-decoration: none;
     font-size: 18px;
-    color: var(--color-primary);
+    color: var(--color-indigo);
     transition: all 0.5s ease;
 
     &:after {
@@ -27,7 +28,7 @@
     }
 
     &:hover {
-      background-color: var(--color-secondary);
+      background-color: var(--color-petrol-70);
       cursor: pointer;
     }
   }
