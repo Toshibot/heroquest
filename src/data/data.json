@@ -1,0 +1,192 @@
+{
+    "Hero": {
+        "Barbarian": {
+            "base_health": 8,
+            "base_mind": 2,
+            "base_defend_dice": 2,
+            "starting_equipment": {
+                "weapon": "Broadsword",
+                "armor": "None"
+            }
+        },
+        "Dwarf": {
+            "base_health": 7,
+            "base_mind": 3,
+            "base_defend_dice": 2,
+            "skill": {
+                "Disarm Trap": {
+                    "description": "You have proficiency to disarm traps without the need for thieves' tools."
+                }
+            },
+            "starting_equipment": {
+                "weapon": "Axe",
+                "armor": "None"
+            },
+            "proficiency": {
+                "weapons": [
+                    "Battleaxe",
+                    "Axe",
+                    "Dagger",
+                    "Shortsword",
+                    "Broadsword",
+                    "Longsword",
+                    "Rapier",
+                    "Staff",
+                    "Crossbow"
+                ]
+            }
+        },
+        "Elf": {
+            "base_health": 6,
+            "base_mind": 4,
+            "base_defend_dice": 2,
+            "starting_equipment": {
+                "weapon": "Shortsword",
+                "armor": "None"
+            }
+        },
+        "Wizard": {
+            "base_health": 4,
+            "base_mind": 6,
+            "base_defend_dice": 2,
+            "starting_equipment": {
+                "weapon": "Dagger",
+                "armor": "None"
+            }
+        }
+    },
+    "Equipment": {
+        "Weapons": {
+            "Broadsword": {
+                "attack_dice": 3,
+                "handed": 1,
+                "cost": 250,
+                "image": "img/equipment/weapons/broadsword.jpg",
+                "description": "This broadsword allows you to roll 3 attack dice. May not be used by the Wizard."
+            },
+            "Axe": {
+                "attack_dice": 2,
+                "handed": 1,
+                "cost": 10,
+                "image": "img/equipment/weapons/axe.jpg",
+                "description": "This axe allows you to roll 2 attack dice. May not be used by the Wizard."
+            },
+            "Shortsword": {
+                "attack_dice": 2,
+                "handed": 1,
+                "cost": 150,
+                "image": "img/equipment/weapons/shortsword.jpg",
+                "description": "This short sword allows you to roll 2 attack dice. May not be used by the Wizard."
+            },
+            "Dagger": {
+                "attack_dice": 1,
+                "handed": 1,
+                "cost": 25,
+                "image": "img/equipment/weapons/dagger.jpg",
+                "description": "This sharp knife gives you the attack of 1 combat die. It can also be thrown at any monster in your line of sight, but is lost once it is thrown. You can only carry one dagger at a time."
+            },
+            "Rapier": {
+                "attack_dice": 2,
+                "handed": 1,
+                "cost": 250,
+                "image": "img/equipment/weapons/rapier.jpg",
+                "description": "This long slender sword allows you to roll 2 attack dice and may be used to attack diagonally. May not be used by the Wizard."
+            },
+            "Longsword": {
+                "attack_dice": 3,
+                "handed": 1,
+                "cost": 350,
+                "image": "img/equipment/weapons/longsword.jpg",
+                "description": "This long blade allows you to roll 3 attack dice. Because of its length, it can be used to attack enemies diagonally. May not be used by the Wizard."
+            },
+            "Battleaxe": {
+                "attack_dice": 4,
+                "handed": 2,
+                "cost": 450,
+                "image": "img/equipment/weapons/battleaxe.jpg",
+                "description": "This axe allows you to roll 4 attack dice. You may not use a shield when using this weapon. May not be used by the Wizard."
+            },
+            "Staff": {
+                "attack_dice": 1,
+                "handed": 2,
+                "cost": 100,
+                "image": "img/equipment/weapons/staff.jpg",
+                "description": "This staff allows you to roll 1 attack die. Because of its length, it can be used to attack enemies diagonally. You may not use a shield when using this weapon."
+            },
+            "Wand": {
+                "attack_dice": 2,
+                "handed": 1,
+                "cost": 125,
+                "image": "img/equipment/weapons/wand.jpg",
+                "description": "This wand allows you to roll 2 attack dice against any monster in your line of sight. It can only be used by the Warlock."
+            },
+            "Crossbow": {
+                "attack_dice": 3,
+                "handed": 0,
+                "cost": 350,
+                "image": "img/equipment/weapons/crossbow.jpg",
+                "description": "This long range weapon gives you the attack strength of 3 combat dice. You may fire at any monster you can see. However, you may not fire at any monster adjacent to you. You have an unlimited supply of bolts for this weapon. May not be used by the Wizard."
+            }
+        },
+        "Armor": {
+            "None": {
+                "defend_dice": 2
+            },
+            "Bracers": {
+                "defend_dice": 1,
+                "slot": "wrist",
+                "cost": 550,
+                "image": "img/equipment/armor/bracers.jpg",
+                "description": "These hardened leather bracers allow you to roll 1 extra defend die."
+            },
+            "Chainmail": {
+                "defend_dice": 1,
+                "slot": "body",
+                "cost": 500,
+                "image": "img/equipment/armor/chainmail.jpg",
+                "description": "This light metal armour gives you 1 extra defend die. May not be used by the Wizard."
+            },
+            "Platemail": {
+                "defend_dice": 2,
+                "slot": "body",
+                "cost": 850,
+                "image": "img/equipment/armor/platemail.jpg",
+                "description": "This heavy metal armor gives you 2 extra defend dice. However because it is so heavy, you may only roll 1 red die for movement while wearing it.May not be used by the Wizard."
+            },
+            "Helmet": {
+                "defend_dice": 1,
+                "slot": "head",
+                "cost": 125,
+                "image": "img/equipment/armor/helmet.jpg",
+                "description": "This metal helmet gives you 1 extra defend die. May not be used by the Wizard."
+            },
+            "Shield": {
+                "defend_dice": 1,
+                "slot": "off-hand",
+                "cost": 150,
+                "image": "img/equipment/armor/shield.jpg",
+                "description": "This hand-held armor gives you 1 extra defend die. May not be used with the Battle Axe or Staff. May not be used by the Wizard."
+            }
+        },
+        "Consumables": {
+            "Health Potion": {
+                "description": "A potion that restores 2d4 + 2 hit points when consumed.",
+                "cost": 50
+            },
+            "Holy Water": {
+                "description": "You may use the Holy Water instead of attacking. It kills any undead creature (skeleton, zombie or mummy). The Holy Water is consumed when used.",
+                "cost": 400
+            }
+        }
+    },
+    "Spells": {
+        "Elemental": {
+            "Fire": {
+                "Breath of Flame": {
+                    "description": "You exhale fire in a 15-foot cone. Each creature in that area must make a Dexterity saving throw, taking 3d6 fire damage on a failed save, or half as much damage on a successful one.",
+                    "level": 2
+                }
+            }
+        }
+    }
+}
