@@ -972,3 +972,26 @@ Tables
     }
   }
 }
+
+/*
+Event Calendar
+======================================================*/
+
+@media screen and (max-width: 769px) {
+  .fc-toolbar.fc-header-toolbar {
+    display: block;
+  }
+}
+
+/*
+Line-breaking long links
+======================================================*/
+
+@media screen and (max-width: 769px) {
+
+  a[href^="mailto:"],
+  a[href^="https:"] {
+    word-break: break-all;
+    word-wrap: break-word;
+  }
+}
