@@ -7,20 +7,6 @@
             "starting_equipment": {
                 "weapon": "Broadsword",
                 "armor": "None"
-            }
-        },
-        "Dwarf": {
-            "base_health": 7,
-            "base_mind": 3,
-            "base_defend_dice": 2,
-            "skill": {
-                "Disarm Trap": {
-                    "description": "You have proficiency to disarm traps without the need for thieves' tools."
-                }
-            },
-            "starting_equipment": {
-                "weapon": "Axe",
-                "armor": "None"
             },
             "proficiency": {
                 "weapons": [
@@ -34,6 +20,136 @@
                     "Staff",
                     "Crossbow"
                 ]
+            },
+            "skills": {
+                "Battle Cry": {
+                    "name": "Battle Cry",
+                    "description": "Roar to make monsters in the room roll 1 less defend die next turn.",
+                    "usage": "Once per quest"
+                },
+                "Cleave": {
+                    "name": "Cleave",
+                    "description": "On a melee kill, deal 1 damage to an adjacent monster.",
+                    "usage": "Once per quest"
+                },
+                "Iron Skin (Passive)": {
+                    "name": "Iron Skin (Passive)",
+                    "description": "When defending, 2+ black shields ignore 1 extra skull.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Power Strike": {
+                    "name": "Power Strike",
+                    "description": "Add +2 attack dice to a single attack. This skill can only be used once per quest.",
+                    "usage": "Once per quest"
+                },
+                "Reckless Charge": {
+                    "name": "Reckless Charge",
+                    "description": "+1 movement die; move 5+ spaces for +1 attack die.",
+                    "usage": "Once per quest"
+                },
+                "Second Wind": {
+                    "name": "Second Wind",
+                    "description": "Free action to restore 2 body points.",
+                    "usage": "Once per quest"
+                },
+                "Unstoppable (Passive)": {
+                    "name": "Unstoppable (Passive)",
+                    "description": "Immune to push, knockback, or stun.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Weapon Master (Passive)": {
+                    "name": "Weapon Master (Passive)",
+                    "description": "You can attack diagonally with any melee weapon.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Intimidating Presence (Passive)": {
+                    "name": "Intimidating Presence (Passive)",
+                    "description": "Adjacent monsters must target you.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Titan's Grip (Passive)": {
+                    "name": "Titan's Grip (Passive)",
+                    "description": "You may wield a two-handed weapon with a shield equipped.",
+                    "usage": "This skill is always active once learned."
+                }
+            }
+        },
+        "Dwarf": {
+            "base_health": 7,
+            "base_mind": 3,
+            "base_defend_dice": 2,
+            "starting_equipment": {
+                "weapon": "Axe",
+                "armor": "None"
+            },
+            "proficiency": {
+                "class_passive": {
+                    "name": "Disarm Traps",
+                    "description": "You have proficiency to disarm traps without the need for thieves' tools."
+                },
+                "weapons": [
+                    "Battleaxe",
+                    "Axe",
+                    "Dagger",
+                    "Shortsword",
+                    "Broadsword",
+                    "Longsword",
+                    "Rapier",
+                    "Staff",
+                    "Crossbow"
+                ]
+            },
+            "skill": {
+                "Stone Sense (Passive)": {
+                    "name": "Stone Sense (Passive)",
+                    "description": "Auto spot secret doors within 4 squares of the Dwarf.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Master Tinker (Passive)": {
+                    "name": "Master Tinker (Passive)",
+                    "description": "Roll +1 extra combat die when disarming traps.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Shield Wall (Passive)": {
+                    "name": "Shield Wall (Passive)",
+                    "description": "Adjacent hero gains +1 defense die when the Dwarf is equipped with a shield.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Grudge Match": {
+                    "name": "Grudge Match",
+                    "description": "+1 attack die against one chosen monster type for the rest of the quest.",
+                    "usage": "Once per quest"
+                },
+                "Tunnel Fighter (Passive)": {
+                    "name": "Tunnel Fighter (Passive)",
+                    "description": "Roll +1 defense die in a corridor.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Stubborn Grit": {
+                    "name": "Stubborn Grit",
+                    "description": "Drop to 1 body point instead of dying.",
+                    "usage": "Once per quest"
+                },
+                "Gold Finder (Passive)": {
+                    "name": "Gold Finder (Passive)",
+                    "description": "Add +50 gold to gold treasure cards.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Mighty Shove": {
+                    "name": "Mighty Shove",
+                    "description": "Push an adjacent monster up to 2 squares.",
+                    "usage": "Once per quest"
+                },
+                "Hardened Armor (Passive)": {
+                    "name": "Hardened Armor (Passive)",
+                    "description": "Traps deal a max of 1 Body Point of damage.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Dwarven Ale": {
+                    "name": "Dwarven Ale",
+                    "description": "Restore 1 Body Point to self or adjacent hero.",
+                    "usage": "Once per quest"
+                }
             }
         },
         "Elf": {
@@ -43,6 +159,80 @@
             "starting_equipment": {
                 "weapon": "Shortsword",
                 "armor": "None"
+            },
+            "proficiency": {
+                "weapons": [
+                    "Axe",
+                    "Dagger",
+                    "Shortsword",
+                    "Broadsword",
+                    "Longsword",
+                    "Rapier",
+                    "Staff",
+                    "Crossbow"
+                ],
+                "spells": {
+                    "base_schools": 1,
+                    "schools": [
+                        "Fire",
+                        "Water",
+                        "Air",
+                        "Earth",
+                        "Elf"
+                    ]
+                }
+            },
+            "skills": {
+                "Fleet Footed (Passive)": {
+                    "name": "Fleet Footed (Passive)",
+                    "description": "Always add +2 to your movement roll.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Quick Shot": {
+                    "name": "Quick Shot",
+                    "description": "Free crossbow or thrown attack before/after action.",
+                    "usage": "Once per quest"
+                },
+                "Shadow Step": {
+                    "name": "Shadow Step",
+                    "description": "Move through squares occupied by monsters.",
+                    "usage": "Once per quest"
+                },
+                "Keen Eye (Passive)": {
+                    "name": "Keen Eye (Passive)",
+                    "description": "Ranged attacks ignore heroes in line of sight.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Arcane Recovery": {
+                    "name": "Arcane Recovery",
+                    "description": "Return 1 used spell card to your hand.",
+                    "usage": "Once per quest"
+                },
+                "Dodge": {
+                    "name": "Dodge",
+                    "description": "Force Zargon to reroll an attack against you.",
+                    "usage": "Once per quest"
+                },
+                "Quick Reflexes (Passive)": {
+                    "name": "Quick Reflexes (Passive)",
+                    "description": "Roll +1 defense die when caught in a trap.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Precise Strike (Passive)": {
+                    "name": "Precise Strike (Passive)",
+                    "description": "Reroll one blank attack die once per turn.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Forest Lore": {
+                    "name": "Forest Lore",
+                    "description": "Heal 2 Body Points to any hero in the room.",
+                    "usage": "Once per quest"
+                },
+                "Ambush (Passive)": {
+                    "name": "Ambush (Passive)",
+                    "description": "+1 attack die against undamaged monsters.",
+                    "usage": "This skill is always active once learned."
+                }
             }
         },
         "Wizard": {
@@ -52,7 +242,185 @@
             "starting_equipment": {
                 "weapon": "Dagger",
                 "armor": "None"
+            },
+            "proficiency": {
+                "weapons": [
+                    "Dagger",
+                    "Staff"
+                ],
+                "spells": {
+                    "base_schools": 2,
+                    "schools": [
+                        "Fire",
+                        "Water",
+                        "Air",
+                        "Earth"
+                    ]
+                }
+            },
+            "skills": {
+                "Arcane Bolt": {
+                    "name": "Arcane Bolt",
+                    "description": "2 attack dice at any visible monster.",
+                    "usage": "Once per turn as your attack action."
+                },
+                "Spell Echo": {
+                    "name": "Spell Echo",
+                    "description": "Cast one spell card twice in one turn.",
+                    "usage": "Once per quest"
+                },
+                "Magic Shield": {
+                    "name": "Magic Shield",
+                    "description": "+1 defense die until next turn after casting.",
+                    "usage": "Once per turn."
+                },
+                "Expanded Grimoire (Passive)": {
+                    "name": "Expanded Grimoire (Passive)",
+                    "description": "Take 1 extra spell set at quest start",
+                    "usage": "This skill is always active once learned."
+                },
+                "Telekinesis": {
+                    "name": "Telekinesis",
+                    "description": "Open doors or disarm traps in line of sight.",
+                    "usage": "Once per quest"
+                },
+                "Mind Blast": {
+                    "name": "Mind Blast",
+                    "description": "Target monster loses 1 mind point",
+                    "usage": "Once per quest"
+                },
+                "Potion Brewer (Passive)": {
+                    "name": "Potion Brewer (Passive)",
+                    "description": "Healing potions restore +2 body points.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Quickend Mind (Passive)": {
+                    "name": "Quickend Mind (Passive)",
+                    "description": "Search for treasure or doors after casting.",
+                    "usage": "This skill is always active once learned."
+                },
+                "Dispel": {
+                    "name": "Dispel",
+                    "description": "Cancel a Dread spell before it takes effect",
+                    "usage": "Once per quest"
+                },
+                "Scroll Scribe": {
+                    "name": "Scroll Scribe",
+                    "description": "Write 1 unused spell for any hero to use.",
+                    "usage": "Once per quest"
+                }
             }
+        }
+    },
+    "levels": {
+        "1": {
+            "experience": 0,
+            "skills_unlocked": 0,
+            "body_or_mind_increase": 0
+        },
+        "2": {
+            "experience": 40,
+            "skills_unlocked": 1,
+            "body_or_mind_increase": 0
+        },
+        "3": {
+            "experience": 100,
+            "skills_unlocked": 1,
+            "body_or_mind_increase": 1
+        },
+        "4": {
+            "experience": 180,
+            "skills_unlocked": 2,
+            "body_or_mind_increase": 1
+        },
+        "5": {
+            "experience": 280,
+            "skills_unlocked": 2,
+            "body_or_mind_increase": 2
+        },
+        "6": {
+            "experience": 400,
+            "skills_unlocked": 3,
+            "body_or_mind_increase": 2
+        },
+        "7": {
+            "experience": 550,
+            "skills_unlocked": 3,
+            "body_or_mind_increase": 3
+        },
+        "8": {
+            "experience": 720,
+            "skills_unlocked": 4,
+            "body_or_mind_increase": 3
+        },
+        "9": {
+            "experience": 920,
+            "skills_unlocked": 5,
+            "body_or_mind_increase": 3
+        },
+        "10": {
+            "experience": 1150,
+            "skills_unlocked": 6,
+            "body_or_mind_increase": 3
+        }
+    },
+    "xp_sources": {
+        "survival": {
+            "name": "Survival",
+            "description": "Each hero who survives the quest/session.",
+            "xp_awarded": 10
+        },
+        "quest_completed": {
+            "name": "Quest Completed",
+            "description": "Each hero gains experience for completing the quest.",
+            "xp_awarded": 20
+        },
+        "monster_kill": {
+            "name": "Monster Kill",
+            "description": "All heroes present when killing a monster gain experience.",
+            "xp_awarded": {
+                "minor": 2,
+                "standard": 4,
+                "elite": 8,
+                "boss": 8
+            }
+        },
+        "traps_secrets": {
+            "name": "Traps and Secrets",
+            "description": "All heroes present when any one hero disarms a trap, discovers a secret door or opens a main chest gains experience.",
+            "xp_awarded": 3
+        }
+    },
+    "Monsters": {
+        "Goblin": {
+            "monster_type": "minor"
+        },
+        "Skeleton": {
+            "monster_type": "minor"
+        },
+        "Zombie": {
+            "monster_type": "minor"
+        },
+        "Orc": {
+            "monster_type": "standard"
+        },
+        "Mummy": {
+            "monster_type": "standard"
+        },
+        "Abomination": {
+            "monster_type": "standard"
+        },
+        "Dread Warrior": {
+            "monster_type": "elite"
+        },
+        "Gargoyle": {
+            "monster_type": "elite"
+        },
+        "Dragon": {
+            "monster_type": "elite"
+        },
+        "Boss": {
+            "monster_type": "boss"
         }
     },
     "Equipment": {
@@ -61,6 +429,7 @@
                 "attack_dice": 3,
                 "handed": 1,
                 "cost": 250,
+                "quality": "common",
                 "image": "img/equipment/weapons/broadsword.jpg",
                 "description": "This broadsword allows you to roll 3 attack dice. May not be used by the Wizard."
             },
@@ -68,6 +437,7 @@
                 "attack_dice": 2,
                 "handed": 1,
                 "cost": 10,
+                "quality": "common",
                 "image": "img/equipment/weapons/axe.jpg",
                 "description": "This axe allows you to roll 2 attack dice. May not be used by the Wizard."
             },
@@ -75,6 +445,7 @@
                 "attack_dice": 2,
                 "handed": 1,
                 "cost": 150,
+                "quality": "common",
                 "image": "img/equipment/weapons/shortsword.jpg",
                 "description": "This short sword allows you to roll 2 attack dice. May not be used by the Wizard."
             },
@@ -82,6 +453,7 @@
                 "attack_dice": 1,
                 "handed": 1,
                 "cost": 25,
+                "quality": "common",
                 "image": "img/equipment/weapons/dagger.jpg",
                 "description": "This sharp knife gives you the attack of 1 combat die. It can also be thrown at any monster in your line of sight, but is lost once it is thrown. You can only carry one dagger at a time."
             },
@@ -89,6 +461,7 @@
                 "attack_dice": 2,
                 "handed": 1,
                 "cost": 250,
+                "quality": "uncommon",
                 "image": "img/equipment/weapons/rapier.jpg",
                 "description": "This long slender sword allows you to roll 2 attack dice and may be used to attack diagonally. May not be used by the Wizard."
             },
@@ -96,6 +469,7 @@
                 "attack_dice": 3,
                 "handed": 1,
                 "cost": 350,
+                "quality": "uncommon",
                 "image": "img/equipment/weapons/longsword.jpg",
                 "description": "This long blade allows you to roll 3 attack dice. Because of its length, it can be used to attack enemies diagonally. May not be used by the Wizard."
             },
@@ -103,6 +477,7 @@
                 "attack_dice": 4,
                 "handed": 2,
                 "cost": 450,
+                "quality": "rare",
                 "image": "img/equipment/weapons/battleaxe.jpg",
                 "description": "This axe allows you to roll 4 attack dice. You may not use a shield when using this weapon. May not be used by the Wizard."
             },
@@ -110,6 +485,7 @@
                 "attack_dice": 1,
                 "handed": 2,
                 "cost": 100,
+                "quality": "common",
                 "image": "img/equipment/weapons/staff.jpg",
                 "description": "This staff allows you to roll 1 attack die. Because of its length, it can be used to attack enemies diagonally. You may not use a shield when using this weapon."
             },
@@ -117,6 +493,7 @@
                 "attack_dice": 2,
                 "handed": 1,
                 "cost": 125,
+                "quality": "common",
                 "image": "img/equipment/weapons/wand.jpg",
                 "description": "This wand allows you to roll 2 attack dice against any monster in your line of sight. It can only be used by the Warlock."
             },
@@ -124,6 +501,7 @@
                 "attack_dice": 3,
                 "handed": 0,
                 "cost": 350,
+                "quality": "uncommon",
                 "image": "img/equipment/weapons/crossbow.jpg",
                 "description": "This long range weapon gives you the attack strength of 3 combat dice. You may fire at any monster you can see. However, you may not fire at any monster adjacent to you. You have an unlimited supply of bolts for this weapon. May not be used by the Wizard."
             }
@@ -136,13 +514,15 @@
                 "defend_dice": 1,
                 "slot": "wrist",
                 "cost": 550,
+                "quality": "uncommon",
                 "image": "img/equipment/armor/bracers.jpg",
-                "description": "These hardened leather bracers allow you to roll 1 extra defend die."
+                "description": "These hardened leather bracers allow you to roll 1 extra defend die. Cannot be combined with chest armour."
             },
             "Chainmail": {
                 "defend_dice": 1,
                 "slot": "body",
                 "cost": 500,
+                "quality": "uncommon",
                 "image": "img/equipment/armor/chainmail.jpg",
                 "description": "This light metal armour gives you 1 extra defend die. May not be used by the Wizard."
             },
@@ -150,6 +530,7 @@
                 "defend_dice": 2,
                 "slot": "body",
                 "cost": 850,
+                "quality": "rare",
                 "image": "img/equipment/armor/platemail.jpg",
                 "description": "This heavy metal armor gives you 2 extra defend dice. However because it is so heavy, you may only roll 1 red die for movement while wearing it.May not be used by the Wizard."
             },
@@ -157,6 +538,7 @@
                 "defend_dice": 1,
                 "slot": "head",
                 "cost": 125,
+                "quality": "common",
                 "image": "img/equipment/armor/helmet.jpg",
                 "description": "This metal helmet gives you 1 extra defend die. May not be used by the Wizard."
             },
@@ -164,6 +546,7 @@
                 "defend_dice": 1,
                 "slot": "off-hand",
                 "cost": 150,
+                "quality": "common",
                 "image": "img/equipment/armor/shield.jpg",
                 "description": "This hand-held armor gives you 1 extra defend die. May not be used with the Battle Axe or Staff. May not be used by the Wizard."
             }
@@ -180,12 +563,60 @@
         }
     },
     "Spells": {
-        "Elemental": {
-            "Fire": {
-                "Breath of Flame": {
-                    "description": "You exhale fire in a 15-foot cone. Each creature in that area must make a Dexterity saving throw, taking 3d6 fire damage on a failed save, or half as much damage on a successful one.",
-                    "level": 2
-                }
+        "Fire": {
+            "Ball of Flame": {
+                "name": "Ball of Flame",
+                "description": "This spell may be cast at any one monster or player. It will inflict two points of Body damage. The victim may roll two dice. For each shield they roll they may reduce the damage by one. The spell is then discarded."
+            },
+            "Courage": {
+                "name": "Courage",
+                "description": "This spell may be cast on any one player. That player may then throw two extra dice each time they attack, until the spell is broken. The spell is broken when there are no more monsters visible to that player. The spell is then discarded."
+            },
+            "Fire of Wrath": {
+                "name": "Fire of Wrath",
+                "description": " This spell may be cast on any one monster or player, anywhere on the board. It will seek out your enemy and inflict one Body point of damage, unless your opponent can roll a shield on one combat die. The spell is then discarded."
+            }
+        },
+        "Earth": {
+            "Heal Body": {
+                "name": "Heal Body",
+                "description": "This spell may be cast on any one player. It will restore up to four Body points that have been lost. the spell is then discarded."
+            },
+            "Pass through Rock": {
+                "name": "Pass through Rock",
+                "description": "This spell may be cast on any one player. That player may then move through walls on their next move. The player may move through as many walls as their movement will allow. The spell is then discarded."
+            },
+            "Rock Skin": {
+                "name": "Rock Skin",
+                "description": "This spell may be cast on any one player. That player may then throw two extra combat dice in defence, until the spell is broken. The spell is broken when that player is wounded. The spell is then discarded."
+            }
+        },
+        "Air": {
+            "Genie": {
+                "name": "Genie",
+                "description": "This spell congures up a Genie who will do one of the following: open any door on the board (the room's contents should be revealed) OR attack anyone on the board. He will attack only once with five combat dice. The spell is then discarded."
+            },
+            "Swift Wind": {
+                "name": "Swift Wind",
+                "description": "This spell may be cast on any one player. That player may then roll twice as many dice as normal the next time he moves. The spell is then discarded."
+            },
+            "Tempest": {
+                "name": "Tempest",
+                "description": "A small Tempest is created which envelops one monster or player of your choice. That monster or player will then miss his next turn. The spell is then discarded."
+            }
+        },
+        "Water": {
+            "Sleep": {
+                "name": "Sleep",
+                "description": "This spell will put one monster or player to sleep. They may try to defend themself by rolling one die per Mind point. If they roll a shield they are unaffected. Once asleep they may not defend if attacked. They will awake if they roll a six at the start of their turn, or if attacked."
+            },
+            "Veil of Mist": {
+                "name": "Veil of Mist",
+                "description": "This spell may be cast on any one player. That player may then move unseen through spaces that are occupied by other players or monsters the next time they move. The spell is then discarded."
+            },
+            "Water of Healing": {
+                "name": "Water of Healing",
+                "description": "This spell may be cast on any one player. It will restore up to four Body points that have been lost. The spell is then discarded."
             }
         }
     }
